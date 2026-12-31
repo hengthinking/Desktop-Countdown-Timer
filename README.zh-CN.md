@@ -115,27 +115,6 @@ ditto "dist/桌面倒计时.app" "/Applications/桌面倒计时.app"
 | 打包 | py2app |
 | 源码 | 单文件：[`sleep_timer.py`](sleep_timer.py) |
 
-## ❓ 常见问题
-
-**会把数据传到网上吗？**
-不会。项目里没有任何网络代码——没有账号、没有统计、没有更新检查。
-
-**为什么 Dock 里有图标？**
-这样它才像一个正常的 Mac 应用：可以右键 Dock 图标选「退出」，也可以按 ⌘Q。倒计时卡片本身仍然是无边框悬浮的。
-
-**设置保存在哪里？**
-`~/Library/Preferences/com.yourname.desktop-timer.plist`（`NSUserDefaults`）：上次时长、透明度、始终置顶、窗口尺寸。
-
-**应用没有签名，macOS 会拦吗？**
-下载后首次打开会拦：应用未经过 Apple 公证，Gatekeeper 会要求确认。请到「系统设置 → 隐私与安全性」点「仍要打开」（旧版系统：右键点击应用 → 打开），只需操作一次。
-
-**能改外观吗？**
-可以——配色、圆角、字体、预设时长都是 [`sleep_timer.py`](sleep_timer.py) 顶部的常量，改完重新打包即可。
-
-## 🤝 贡献
-
-欢迎提 Issue 和 PR。目标是保持小而原生、运行时零外部依赖——如果一个功能塞不进一个可读的单文件，它大概率应该单独做一个应用。
-
 ## 📄 开源协议
 
 [MIT](LICENSE) © hengthinking

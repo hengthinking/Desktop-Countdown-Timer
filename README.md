@@ -117,27 +117,6 @@ Pick a duration
 | Packaging | py2app |
 | Source | One file: [`sleep_timer.py`](sleep_timer.py) |
 
-## ❓ FAQ
-
-**Does it send anything over the network?**
-No. There is no networking code at all — no accounts, no analytics, no update checks.
-
-**Why does it show a Dock icon?**
-So it behaves like a normal Mac app: right-click the Dock icon to choose Quit, or press ⌘Q. The countdown card itself stays borderless and floating.
-
-**Where are my settings stored?**
-In `~/Library/Preferences/com.yourname.desktop-timer.plist` (`NSUserDefaults`): last duration, opacity, always-on-top, and window size.
-
-**The app is unsigned — will macOS block it?**
-On the first launch after downloading, yes: macOS Gatekeeper asks for confirmation because the app isn't notarized by Apple. Go to **System Settings → Privacy & Security** and click **Open Anyway** (on older macOS: right-click the app → Open). You only need to do this once.
-
-**Can I change the look?**
-Yes — colors, radii, fonts, and preset durations are constants at the top of [`sleep_timer.py`](sleep_timer.py). Edit, rebuild, done.
-
-## 🤝 Contributing
-
-Issues and pull requests are welcome. The goal is to keep this small, native, and dependency-free at runtime — if a feature can't fit in a single readable file, it probably belongs in a separate app.
-
 ## 📄 License
 
 [MIT](LICENSE) © hengthinking
