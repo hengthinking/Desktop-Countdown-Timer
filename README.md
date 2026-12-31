@@ -29,9 +29,7 @@ No account, no ads, no analytics, no network. Just a countdown.
 
 - **Pomodoro and deep work** — keep a 25-minute focus block in the corner without a full productivity suite.
 - **Meetings, talks, and live streams** — a glanceable countdown that stays visible while you present.
-- **Cooking and baking** — 10 minutes for the pasta, 45 for the roast; it floats over your recipe.
 - **Study and exams** — time-box practice sets, reading, or revision.
-- **Workouts, stretching, and meditation** — 5-minute eye-rest breaks or 1-minute plank holds.
 - **Minimalists** — if you just want a timer, you get a timer.
 
 ## 📦 Install
