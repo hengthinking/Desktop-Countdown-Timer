@@ -34,7 +34,15 @@
 
 ## 📦 安装
 
-### 方式一：让 AI 编程助手帮你装
+### 方式一：直接下载安装包
+
+前往 [Releases](https://github.com/hengthinking/Desktop-Countdown-Timer/releases/latest) 下载最新版 `Desktop-Countdown-v0.2.1.zip`。
+
+解压后把 `桌面倒计时.app` 拖进「应用程序」即可运行。Universal 通用二进制，Apple Silicon 和 Intel Mac 都能用。
+
+> **首次打开提示**：应用没有 Apple 开发者签名/公证，macOS 第一次会拦截。请到「系统设置 → 隐私与安全性」，往下找到并点击「仍要打开」（旧版系统：右键点击应用 → 打开）。只需操作一次。
+
+### 方式二：让 AI 编程助手帮你装
 
 把这个仓库地址发给你的 AI 助手（Claude Code、Codex 等），说一声 **「安装这个」**。它会自动克隆、构建并把 App 放进 `/Applications`，大约两分钟。
 
@@ -42,7 +50,7 @@
 https://github.com/hengthinking/Desktop-Countdown-Timer
 ```
 
-### 方式二：从源码构建
+### 方式三：从源码构建
 
 需要 macOS 12+ 和 Python 3.9+（系统自带的 Python 即可）。
 
@@ -60,7 +68,7 @@ python3 -m venv venv
 ditto "dist/桌面倒计时.app" "/Applications/桌面倒计时.app"
 ```
 
-### 方式三：不打包，直接运行源码
+### 方式四：不打包，直接运行源码
 
 ```bash
 ./venv/bin/python sleep_timer.py
@@ -119,7 +127,7 @@ ditto "dist/桌面倒计时.app" "/Applications/桌面倒计时.app"
 `~/Library/Preferences/com.yourname.desktop-timer.plist`（`NSUserDefaults`）：上次时长、透明度、始终置顶、窗口尺寸。
 
 **应用没有签名，macOS 会拦吗？**
-本地构建未签名，自行运行没有 Gatekeeper 提示；如果把 `.app` 拷到别的 Mac，第一次打开时右键 → 打开。
+下载后首次打开会拦：应用未经过 Apple 公证，Gatekeeper 会要求确认。请到「系统设置 → 隐私与安全性」点「仍要打开」（旧版系统：右键点击应用 → 打开），只需操作一次。
 
 **能改外观吗？**
 可以——配色、圆角、字体、预设时长都是 [`sleep_timer.py`](sleep_timer.py) 顶部的常量，改完重新打包即可。

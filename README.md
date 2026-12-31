@@ -34,7 +34,15 @@ No account, no ads, no analytics, no network. Just a countdown.
 
 ## 📦 Install
 
-### Option 1: Let your AI coding agent do it
+### Option 1: Download the app
+
+Grab the latest release: **[Download Desktop-Countdown-v0.2.1.zip](https://github.com/hengthinking/Desktop-Countdown-Timer/releases/latest)**
+
+Unzip it, drag `桌面倒计时.app` into `/Applications`, and run it. Universal build — works on both Apple Silicon and Intel Macs.
+
+> **First launch on another Mac:** the app is unsigned (no paid Apple Developer certificate), so macOS Gatekeeper will block it the first time. Open **System Settings → Privacy & Security**, scroll down and click **Open Anyway** (on older macOS: right-click the app → **Open**). You only need to do this once.
+
+### Option 2: Let your AI coding agent do it
 
 Send your coding agent (Claude Code, Codex, etc.) this repo URL and say **"install this"**. It will clone, build, and put the app in `/Applications` — about two minutes.
 
@@ -42,7 +50,7 @@ Send your coding agent (Claude Code, Codex, etc.) this repo URL and say **"insta
 https://github.com/hengthinking/Desktop-Countdown-Timer
 ```
 
-### Option 2: Build from source
+### Option 3: Build from source
 
 Requires macOS 12+ and Python 3.9+ (the system Python works).
 
@@ -60,7 +68,7 @@ python3 -m venv venv
 ditto "dist/桌面倒计时.app" "/Applications/桌面倒计时.app"
 ```
 
-### Option 3: Run straight from source
+### Option 4: Run straight from source
 
 No packaging needed:
 
@@ -121,7 +129,7 @@ So it behaves like a normal Mac app: right-click the Dock icon to choose Quit, o
 In `~/Library/Preferences/com.yourname.desktop-timer.plist` (`NSUserDefaults`): last duration, opacity, always-on-top, and window size.
 
 **The app is unsigned — will macOS block it?**
-The build is local and unsigned. If you copy the `.app` to another Mac, right-click → Open the first time.
+On the first launch after downloading, yes: macOS Gatekeeper asks for confirmation because the app isn't notarized by Apple. Go to **System Settings → Privacy & Security** and click **Open Anyway** (on older macOS: right-click the app → Open). You only need to do this once.
 
 **Can I change the look?**
 Yes — colors, radii, fonts, and preset durations are constants at the top of [`sleep_timer.py`](sleep_timer.py). Edit, rebuild, done.
