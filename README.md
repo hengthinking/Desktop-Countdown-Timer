@@ -4,7 +4,7 @@
 
 🌐 [English](README.md) | [简体中文](README.zh-CN.md)
 
-![Desktop Countdown](assets/preview-countdown.jpg)
+![Desktop Countdown](assets/preview-sunset.jpg)
 
 ![Platform](https://img.shields.io/badge/platform-macOS%2012%2B-lightgrey)
 ![Built with](https://img.shields.io/badge/built%20with-Python%20%2B%20PyObjC-blue)
